@@ -35,7 +35,6 @@ console.log(`hey it's my first node app !!!`)
 // npm init (step by step, press enter to skip)
 // npm init -y (everything default)
 
-const { log } = require('console');
 const _ = require('lodash');
 
 const items = [1, [2, [3, [4]]]];
