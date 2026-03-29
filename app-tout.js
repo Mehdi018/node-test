@@ -35,9 +35,21 @@ console.log(`hey it's my first node app !!!`)
 // npm init (step by step, press enter to skip)
 // npm init -y (everything default)
 
-const _ = require('lodash');
+//const _ = require('lodash');
+//const { log } = require('console');
 
-const items = [1, [2, [3, [4]]]];
+//const items = [1, [2, [3, [4]]]];
 
-const newItems = _.flattenDeep(items);
-console.log(newItems);
+//const newItems = _.flattenDeep(items);
+//console.log(newItems);
+//console.log("hello world");
+
+const { createReadStream} = require('fs');
+
+const stream = createReadStream('./content/big.txt', {encoding: 'utf8'});
+
+stream.on('data', (result) => {
+  console.log(result);
+})
+
+stream.on('error', (err) => console.log(err));
